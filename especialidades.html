@@ -1,456 +1,66 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Áreas de Atuação | Dra. Ivanilde Cavalcanti</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap"
-        rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-        rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-        rel="stylesheet" />
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#339999",
-                        "sand": "#F5E4D4",
-                        "custom-gray": "#616160",
-                        "background-light": "#f6f8f8",
-                        "background-dark": "#141e1e",
-                    },
-                    fontFamily: {
-                        "display": ["Newsreader", "serif"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                },
-            },
-        }
-    </script>
-    <style>
-        body {
-            font-family: 'Newsreader', serif;
-        }
-
-        .specialty-card:hover {
-            transform: translateY(-4px);
-            transition: all 0.3s ease;
-        }
-
-        /* WhatsApp FAB — anéis animados nos pseudo-elementos (não no botão,
-           para não sobrescrever o hover:scale do Tailwind) */
-        .wa-fab::before,
-        .wa-fab::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            border-radius: 9999px;
-            border: 2px solid rgba(37, 211, 102, .55);
-            animation: wa-ring 2.6s ease-out infinite;
-            pointer-events: none;
-        }
-
-        .wa-fab::after {
-            animation-delay: 1.3s;
-        }
-
-        @keyframes wa-ring {
-            0% {
-                transform: scale(1);
-                opacity: .7;
-            }
-
-            70% {
-                transform: scale(1.55);
-                opacity: 0;
-            }
-
-            100% {
-                transform: scale(1.55);
-                opacity: 0;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-
-            .wa-fab::before,
-            .wa-fab::after {
-                animation: none;
-            }
-        }
-    </style>
-    <!-- Google Ads: rastreamento de conversões (WhatsApp + Doctoralia) -->
-    <script src="assets/analytics.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fcfaf7">
+  <title>Áreas de atuação | Dra. Ivanilde Cavalcanti</title>
+  <meta name="description" content="Áreas de atendimento da endocrinologista Dra. Ivanilde Cavalcanti, incluindo diabetes, obesidade, tireoide e menopausa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/premium.css">
+  <script>
+    // Preserva o rastreamento do site oficial e evita dados de teste nas prévias.
+    if (["www.ivanildecavalcanti.com.br","ivanildecavalcanti.com.br"].includes(location.hostname)) {
+      const analytics = document.createElement("script"); analytics.src = "assets/analytics.js"; analytics.defer = true; document.head.appendChild(analytics);
+    }
+  </script>
 </head>
-
-<body class="bg-background-light dark:bg-background-dark text-custom-gray">
-    <!-- Top Navigation Bar -->
-    <header class="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-md border-b border-sand/30 px-6 lg:px-20 py-5">
-        <div class="max-w-7xl mx-auto flex items-center justify-between">
-            <a href="index.html" class="flex items-center">
-                <img src="logo.png" alt="Dra. Ivanilde Cavalcanti - Endocrinologia e Metabologia"
-                    class="h-28 w-auto object-contain" />
-            </a>
-            <nav class="hidden md:flex items-center gap-10">
-                <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Início</a>
-                <a class="text-sm font-medium hover:text-primary transition-colors border-b-2 border-primary"
-                    href="especialidades.html">Áreas de Atuação</a>
-                <a class="text-sm font-medium hover:text-primary transition-colors" href="sobre.html">Sobre Ivanilde</a>
-            </nav>
-            <div class="flex items-center gap-4">
-                <a href="https://www.instagram.com/ivanildecavalcanti.endocrino/" target="_blank" rel="noopener"
-                    aria-label="Instagram da Dra. Ivanilde"
-                    class="w-11 h-11 rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-white transition-all flex items-center justify-center shrink-0">
-                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                        <path
-                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.266.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                    </svg>
-                </a>
-                <a href="https://wa.me/5581996849482" target="_blank"
-                    class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg font-bold text-sm transition-all shadow-sm flex items-center gap-2">
-                    <span class="material-symbols-outlined text-base">calendar_month</span>
-                    <span class="hidden sm:inline">Agendar Consulta</span>
-                </a>
-            </div>
-        </div>
-    </header>
-    <main>
-        <!-- Hero Section -->
-        <section class="bg-sand/30 py-20 px-6 lg:px-20">
-            <div class="max-w-4xl mx-auto text-center">
-                <span class="text-primary font-semibold tracking-widest uppercase text-sm mb-4 block">Expertise
-                    Médica</span>
-                <h1 class="text-5xl md:text-6xl font-display font-bold text-slate-900 mb-6">Áreas de Atuação</h1>
-                <p class="text-lg md:text-xl text-custom-gray max-w-2xl mx-auto leading-relaxed">
-                    Oferecemos tratamentos especializados e humanizados, focados no equilíbrio hormonal e no bem-estar
-                    integral de cada paciente.
-                </p>
-            </div>
-        </section>
-        <!-- Specialties Grid Section -->
-        <section class="py-24 px-6 lg:px-20 bg-white">
-            <div class="max-w-7xl mx-auto">
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Card 1: Diabetes -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">bloodtype</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Diabetes</h3>
-                        <p class="text-custom-gray leading-relaxed">Controle glicêmico personalizado e prevenção de
-                            complicações para uma vida ativa e saudável.</p>
-                    </div>
-                    <!-- Card 2: Tireoide -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">nephrology</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Tireoide</h3>
-                        <p class="text-custom-gray leading-relaxed">Diagnóstico e tratamento de nódulos,
-                            hipotireoidismo, hipertireoidismo e outras disfunções.</p>
-                    </div>
-                    <!-- Card 3: Obesidade -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">monitor_weight</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Obesidade</h3>
-                        <p class="text-custom-gray leading-relaxed">Gerenciamento de peso com abordagem científica e
-                            suporte metabólico personalizado.</p>
-                    </div>
-                    <!-- Card 4: Distúrbios Hormonais -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">physical_therapy</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Distúrbios Hormonais</h3>
-                        <p class="text-custom-gray leading-relaxed">Tratamento de desequilíbrios que afetam o
-                            crescimento, o humor e o metabolismo geral.</p>
-                    </div>
-                    <!-- Card 5: Síndrome Metabólica -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">health_metrics</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Síndrome Metabólica</h3>
-                        <p class="text-custom-gray leading-relaxed">Gestão integrada de fatores de risco cardiovascular
-                            como pressão alta e gordura abdominal.</p>
-                    </div>
-                    <!-- Card 6: Colesterol -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">heart_check</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Colesterol</h3>
-                        <p class="text-custom-gray leading-relaxed">Acompanhamento do perfil lipídico para prevenção de
-                            doenças do coração e circulação.</p>
-                    </div>
-                    <!-- Card 7: Osteoporose -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">skeleton</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Osteoporose</h3>
-                        <p class="text-custom-gray leading-relaxed">Prevenção de fraturas e cuidados com a saúde óssea
-                            em diferentes fases da vida.</p>
-                    </div>
-                    <!-- Card 8: Menopausa -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">female</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Menopausa</h3>
-                        <p class="text-custom-gray leading-relaxed">Qualidade de vida e terapia de reposição hormonal
-                            segura durante a transição climaterica.</p>
-                    </div>
-                    <!-- Card 9: Check-up -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">assignment_turned_in</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Check-up</h3>
-                        <p class="text-custom-gray leading-relaxed">Avaliação endocrinológica completa e preventiva para
-                            manter sua saúde em dia.</p>
-                    </div>
-                    <!-- Card 10: Distúrbios da Menstruação -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">cycle</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Distúrbios da Menstruação</h3>
-                        <p class="text-custom-gray leading-relaxed">Investigação e tratamento de irregularidades
-                            menstruais, amenorreia e sangramento anormal.</p>
-                    </div>
-                    <!-- Card 11: Glândula Suprarrenal -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">immunology</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Glândula Suprarrenal</h3>
-                        <p class="text-custom-gray leading-relaxed">Diagnóstico e manejo de doenças como Cushing,
-                            Addison e incidentalomas adrenais.</p>
-                    </div>
-                    <!-- Card 12: Hipófise -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">neurology</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Hipófise</h3>
-                        <p class="text-custom-gray leading-relaxed">Avaliação e tratamento de tumores hipofisários e
-                            alterações hormonais relacionadas à glândula.</p>
-                    </div>
-                    <!-- Card 13: Síndrome do Ovário Policístico -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">gynecology</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Síndrome do Ovário Policístico</h3>
-                        <p class="text-custom-gray leading-relaxed">Tratamento hormonal individualizado para controle da
-                            SOP, fertilidade e qualidade de vida.</p>
-                    </div>
-                    <!-- Card 14: Distúrbios da Testosterona -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">male</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Distúrbios da Testosterona</h3>
-                        <p class="text-custom-gray leading-relaxed">Investigação e tratamento de deficiência ou excesso
-                            de testosterona no organismo masculino e feminino.</p>
-                    </div>
-                    <!-- Card 15: Longevidade -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">elderly</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Longevidade</h3>
-                        <p class="text-custom-gray leading-relaxed">Medicina preventiva e hormonal focada em
-                            envelhecimento saudável, energia e bem-estar duradouro.</p>
-                    </div>
-                    <!-- Card 16: Excesso de Pelo (Hirsutismo) — centralizado -->
-                    <div
-                        class="specialty-card bg-white p-8 rounded-xl border border-sand/50 shadow-sm flex flex-col items-center text-center group lg:col-start-2">
-                        <div
-                            class="w-16 h-16 bg-sand/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
-                            <span class="material-symbols-outlined text-primary text-3xl">dermatology</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">Excesso de Pelo (Hirsutismo)</h3>
-                        <p class="text-custom-gray leading-relaxed">Investigação das causas hormonais do hirsutismo e
-                            tratamento personalizado para cada caso.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- CTA Section -->
-        <section class="py-24 px-6 lg:px-20 bg-sand/20">
-            <div class="max-w-4xl mx-auto bg-white rounded-2xl p-12 text-center shadow-xl border border-sand/30">
-                <h2 class="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-4">Ainda tem dúvidas sobre
-                    algum tratamento?</h2>
-                <p class="text-lg text-custom-gray mb-10 leading-relaxed">
-                    Estamos à disposição para esclarecer suas perguntas e encontrar o melhor caminho para sua saúde.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="https://wa.me/5581996849482" target="_blank"
-                        class="bg-primary hover:bg-primary/90 text-white px-10 py-4 rounded-lg font-bold text-lg transition-all flex items-center justify-center gap-2">
-                        <span class="material-symbols-outlined">chat</span>
-                        Tem dúvidas? Entre em contato
-                    </a>
-                    <a href="index.html#locais"
-                        class="bg-white border-2 border-primary text-primary hover:bg-primary/5 px-10 py-4 rounded-lg font-bold text-lg transition-all flex items-center justify-center gap-2">
-                        <span class="material-symbols-outlined">location_on</span>
-                        Local de Atendimento
-                    </a>
-                </div>
-            </div>
-        </section>
-        <!-- Footer Visual Element -->
-        <section class="w-full h-[400px] relative overflow-hidden">
-            <div class="absolute inset-0 bg-black/30 z-10"></div>
-            <div class="absolute inset-0 flex items-center justify-center z-20 text-white text-center px-4">
-                <div class="max-w-2xl">
-                    <h2 class="text-4xl font-display font-bold mb-4 italic">Cuidando de você em cada detalhe metabólico.
-                    </h2>
-                </div>
-            </div>
-            <img alt="Clínica Moderna" class="w-full h-full object-cover"
-                data-alt="Modern medical clinic reception with soft lighting"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgEna2rLaOtkNKD0V7KxA-J17AecXhkJWowyV_8CoSoob5gzko7qZvii0ytdGIr_8fXIH6yRdVAPcP9jCYIzyktY9SYn-jbMq-PWWUl1i3V0X1PElIdPU0hDk5nz8PA67Nw2wOJvvSe2mfcSThCPJhhDwSTfznaZSHNoYn7DNbJ1yyzOutAY67EftFBjlaM-3ymFCdID9f7w21PxncLb4nK6_qAWeWR84LdA_l67S0XvIOB17_4xq_2YjA4Oa1MH09tvoKQAEhjjU" />
-        </section>
-    </main>
-    <footer class="bg-slate-900 text-white py-16 px-6 lg:px-20 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
-            <!-- Social Media -->
-            <div class="col-span-1 md:col-span-2">
-                <p class="text-slate-400 max-w-sm mb-6 leading-relaxed">
-                    Especialista em Endocrinologia e Metabologia com foco em atendimento personalizado e medicina
-                    baseada em evidências.
-                </p>
-                <div class="flex gap-4">
-                    <!-- Instagram -->
-                    <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-[#E1306C] transition-colors"
-                        href="https://www.instagram.com/ivanildecavalcanti.endocrino/" aria-label="Instagram"
-                        target="_blank">
-                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                            <path
-                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.266.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                        </svg>
-                    </a>
-                    <!-- YouTube -->
-                    <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-[#FF0000] transition-colors"
-                        href="#" aria-label="YouTube" target="_blank">
-                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                            <path
-                                d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
-                        </svg>
-                    </a>
-                    <!-- Currículo -->
-                    <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"
-                        href="https://www.escavador.com/sobre/9599033/ivanilde-vasconcelos-cavalcanti" target="_blank"
-                        aria-label="Currículo">
-                        <span class="material-symbols-outlined text-xl">description</span>
-                    </a>
-                </div>
-            </div>
-            <!-- Links Rápidos -->
-            <div>
-                <h4 class="font-bold mb-6 text-sand">Links Rápidos</h4>
-                <ul class="space-y-4 text-slate-400 text-sm">
-                    <li><a class="hover:text-primary transition-colors"
-                            href="https://www.escavador.com/sobre/9599033/ivanilde-vasconcelos-cavalcanti"
-                            target="_blank">Sobre Dra. Ivanilde</a></li>
-                    <li><a class="hover:text-primary transition-colors" href="index.html#locais">Locais de Atendimento</a></li>
-                    <li><a class="hover:text-primary transition-colors" href="https://wa.me/5581996849482"
-                            target="_blank">Agendamento Online</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4 class="font-bold mb-6 text-sand">Contato</h4>
-                <ul class="space-y-4 text-slate-400 text-sm">
-                    <li class="flex items-start gap-3">
-                        <span class="material-symbols-outlined text-primary text-lg">location_on</span>
-                        <span><strong class="text-sand font-bold">Hospital Português — Clínica RCDB</strong><br />Av. Gov.
-                            Agamenon Magalhães, 4760<br />Paissandu, Recife - PE<br /><span class="text-slate-500">Seg. e
-                                Qui.: 13:00–19:00</span></span>
-                    </li>
-                    <li class="flex items-start gap-3">
-                        <span class="material-symbols-outlined text-primary text-lg">location_on</span>
-                        <span><strong class="text-sand font-bold">Clínica Lunes — RioMar Trade Center</strong><br />Av.
-                            República do Líbano, 251 — Torre 4, Sala 1813<br />Pina, Recife - PE<br /><span
-                                class="text-slate-500">Sex.: 08:00–13:00</span></span>
-                    </li>
-                    <li class="flex items-center gap-3">
-                        <span class="material-symbols-outlined text-primary text-lg">call</span>
-                        <a href="https://wa.me/5581996849482" target="_blank"
-                            class="hover:text-primary transition-colors">(81) 99684-9482</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-        <div
-            class="max-w-7xl mx-auto border-t border-slate-800 mt-16 pt-8 flex flex-col md:row justify-between items-center text-xs text-slate-500">
-            <p>© 2024 Dra. Ivanilde Cavalcanti. Todos os direitos reservados.</p>
-            <div class="flex gap-6 mt-4 md:mt-0">
-                <a class="hover:text-white" href="#">Política de Privacidade</a>
-                <a class="hover:text-white" href="#">Termos de Uso</a>
-            </div>
-        </div>
-    </footer>
-
-    <!-- WhatsApp FAB -->
-    <a class="wa-fab fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all group"
-        href="https://wa.me/5581996849482" target="_blank" aria-label="WhatsApp">
-        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
-            <path
-                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
-        </svg>
-        <span
-            class="absolute right-full mr-4 bg-white text-slate-900 px-4 py-2 rounded-lg text-sm font-bold shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
-            Fale comigo no WhatsApp
-        </span>
-    </a>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="index.html" aria-label="Dra. Ivanilde Cavalcanti, início"><img src="logo.png" width="2481" height="877" alt="Dra. Ivanilde Cavalcanti — Endocrinologia e Metabologia"></a>
+  <nav class="desktop-nav" aria-label="Navegação principal"><a href="index.html">Início</a>
+<a href="sobre.html">Sobre</a>
+<a href="especialidades.html" aria-current="page">Áreas de atuação</a>
+<a href="index.html#entrevistas">Entrevistas</a>
+<a href="clinica.html">Consultórios</a></nav>
+  <a class="btn btn-primary" href="https://wa.me/5581996849482" target="_blank" rel="noopener noreferrer">Agendar consulta <span aria-hidden="true">↗</span></a>
+  <details class="mobile-nav"><summary>Menu</summary><nav aria-label="Navegação mobile"><a href="index.html">Início</a>
+<a href="sobre.html">Sobre</a>
+<a href="especialidades.html" aria-current="page">Áreas de atuação</a>
+<a href="index.html#entrevistas">Entrevistas</a>
+<a href="clinica.html">Consultórios</a><a class="btn btn-primary" href="https://wa.me/5581996849482" target="_blank" rel="noopener noreferrer">Agendar consulta <span aria-hidden="true">↗</span></a></nav></details>
+</div></header>
+<main id="conteudo"><section class="page-intro"><div class="wrap"><p class="kicker">Endocrinologia e Metabologia</p><h1>Áreas de <em>atuação.</em></h1><p class="lead">Avaliação e acompanhamento de condições hormonais e metabólicas, com atenção à história clínica e às necessidades de cada pessoa.</p></div></section><section class="section white"><div class="wrap"><div class="services-grid"><article class="service"><span aria-hidden="true">01</span><div><h3>Obesidade e controle do peso</h3><p>Avaliação clínica e acompanhamento individualizado do peso e da saúde metabólica.</p></div></article>
+<article class="service"><span aria-hidden="true">02</span><div><h3>Diabetes</h3><p>Avaliação e acompanhamento do controle glicêmico, considerando necessidades e tratamento de cada paciente.</p></div></article>
+<article class="service"><span aria-hidden="true">03</span><div><h3>Tireoide</h3><p>Avaliação de nódulos, hipotireoidismo, hipertireoidismo e outras alterações da tireoide.</p></div></article>
+<article class="service"><span aria-hidden="true">04</span><div><h3>Menopausa e saúde hormonal</h3><p>Investigação de sintomas e avaliação individual das opções de cuidado na transição hormonal.</p></div></article>
+<article class="service"><span aria-hidden="true">05</span><div><h3>Colesterol</h3><p>Acompanhamento de alterações do perfil lipídico e dos fatores de risco associados.</p></div></article>
+<article class="service"><span aria-hidden="true">06</span><div><h3>Síndrome metabólica</h3><p>Avaliação integrada de fatores de risco metabólicos e cardiovasculares.</p></div></article>
+<article class="service"><span aria-hidden="true">07</span><div><h3>Distúrbios hormonais</h3><p>Investigação de alterações hormonais que podem interferir no metabolismo e no bem-estar.</p></div></article>
+<article class="service"><span aria-hidden="true">08</span><div><h3>Osteoporose</h3><p>Avaliação da saúde óssea e dos fatores de risco de fratura.</p></div></article>
+<article class="service"><span aria-hidden="true">09</span><div><h3>Check-up endocrinológico</h3><p>Avaliação preventiva conforme história clínica, sintomas e necessidades individuais.</p></div></article>
+<article class="service"><span aria-hidden="true">10</span><div><h3>Distúrbios da menstruação</h3><p>Investigação de irregularidades menstruais e possíveis alterações hormonais associadas.</p></div></article>
+<article class="service"><span aria-hidden="true">11</span><div><h3>Glândulas suprarrenais</h3><p>Avaliação e acompanhamento das doenças que afetam as suprarrenais.</p></div></article>
+<article class="service"><span aria-hidden="true">12</span><div><h3>Hipófise</h3><p>Investigação de alterações hormonais relacionadas à hipófise.</p></div></article>
+<article class="service"><span aria-hidden="true">13</span><div><h3>Síndrome do ovário policístico</h3><p>Avaliação dos aspectos hormonais e metabólicos da SOP.</p></div></article>
+<article class="service"><span aria-hidden="true">14</span><div><h3>Distúrbios da testosterona</h3><p>Investigação de alterações nos níveis de testosterona, conforme indicação clínica.</p></div></article>
+<article class="service"><span aria-hidden="true">15</span><div><h3>Longevidade</h3><p>Acompanhamento endocrinológico e metabólico nas diferentes fases da vida.</p></div></article>
+<article class="service"><span aria-hidden="true">16</span><div><h3>Hirsutismo</h3><p>Investigação de fatores hormonais que podem estar associados ao excesso de pelos.</p></div></article></div><p class="muted" style="margin-top:24px">As informações são educativas e não substituem a avaliação médica individual.</p></div></section><section class="section-sm cta"><div class="wrap"><h2>Um novo passo no cuidado<br> com a sua saúde.</h2><p>Entre em contato com a equipe para saber mais sobre o atendimento e consultar a disponibilidade de horários.</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/5581996849482" target="_blank" rel="noopener noreferrer">Agendar pelo WhatsApp <span aria-hidden="true">↗</span></a><a class="btn btn-secondary" href="https://www.doctoralia.com.br/z/caqYK2" target="_blank" rel="noopener noreferrer">Agendar pelo Doctoralia <span aria-hidden="true">↗</span></a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="footer-grid">
+    <div><h3>Dra. Ivanilde Cavalcanti</h3><p>Endocrinologia e Metabologia · Clínica Médica</p><p style="margin-top:12px">CRM-PE 27396 · RQE 13660 (Endocrinologia)<br>RQE 12999 (Clínica Médica)</p></div>
+    <div><strong>Conheça</strong><a href="sobre.html">Trajetória profissional</a><a href="especialidades.html">Áreas de atuação</a><a href="index.html#entrevistas">Entrevistas e mídia</a><a href="clinica.html">Locais de atendimento</a></div>
+    <div><strong>Agendamento</strong><a href="https://wa.me/5581996849482" target="_blank" rel="noopener noreferrer">WhatsApp · (81) 99684-9482</a><a href="https://www.doctoralia.com.br/z/caqYK2" target="_blank" rel="noopener noreferrer">Doctoralia</a><a href="https://www.instagram.com/ivanildecavalcanti.endocrino/" target="_blank" rel="noopener noreferrer">Instagram</a><p style="margin-top:8px">Atendimento particular em Recife, PE.</p></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Dra. Ivanilde Cavalcanti.</span><span>Informações de caráter educativo. Não substituem uma consulta médica.</span></div>
+</div></footer>
+<div class="mobile-cta"><a class="btn btn-primary" href="https://wa.me/5581996849482" target="_blank" rel="noopener noreferrer">Agendar consulta <span aria-hidden="true">↗</span></a></div>
+<script>
+  document.querySelectorAll(".mobile-nav a").forEach(a => a.addEventListener("click", () => { a.closest("details").open = false; }));
+</script>
 </body>
-
 </html>
