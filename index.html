@@ -156,6 +156,21 @@ html{scroll-padding-top:165px}body{overflow-x:hidden}
 .reading a,.summary a{color:#236e6e;text-decoration:underline;text-underline-offset:3px}
 .reading strong{color:#0f172a}
 @media(prefers-reduced-motion:reduce){.reveal,.reveal-left,.reveal-right{opacity:1!important;transform:none!important}*{transition:none!important;animation:none!important}}
+</style><style>
+.press-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;margin:36px auto 42px;text-align:left}
+.press-item{display:flex;align-items:center;overflow:hidden;background:white;border-radius:16px;box-shadow:0 6px 22px #0f172a0a}
+.press-item:first-child{display:block;grid-row:span 2}
+.press-cover{position:relative;flex:0 0 36%;align-self:stretch;overflow:hidden;background:#163c43;min-height:195px}
+.press-item:first-child .press-cover{aspect-ratio:16/9;min-height:0}
+.press-cover img{position:absolute;width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.press-cover span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#339999;color:white;font-size:20px;line-height:52px;text-align:center;width:52px;border-radius:50%;box-shadow:0 4px 20px #0003}
+.press-item:hover img,.photos a:hover img{transform:scale(1.05)}
+.press-text{padding:clamp(16px,2vw,30px)}
+.press-text small{letter-spacing:.09em;font-size:12px;text-transform:uppercase;font-weight:700;color:#267574}
+.press-text h3{font-size:clamp(20px,1.7vw,24px);line-height:1.2;margin:10px 0 14px;font-weight:700;color:#0f172a}
+.press-item:first-child h3{font-size:clamp(23px,2vw,30px)}
+.press-text b{font-size:15px;color:#267574}
+@media(max-width:920px){.press-grid{grid-template-columns:1fr;max-width:610px}.press-item:not(:first-child) .press-cover{flex-basis:32%}}
 </style></head>
 
 <body class="bg-background-light text-gray-custom">
@@ -219,7 +234,7 @@ html{scroll-padding-top:165px}body{overflow-x:hidden}
           <span class="material-symbols-outlined text-lg">calendar_month</span>
           Agendar Consulta
         </a>
-      <a class="mobile-link px-3 py-3" href="blog.html">Blog</a><a class="mobile-link px-3 py-3" href="index.html#blog">Artigos e eventos</a><a class="mobile-link px-3 py-3" href="index.html#locais">Locais de atendimento</a></nav>
+      <a class="mobile-link px-3 py-3" href="blog.html">Blog</a><a class="mobile-link px-3 py-3" href="index.html#entrevistas">Entrevistas</a><a class="mobile-link px-3 py-3" href="index.html#locais">Locais de atendimento</a></nav>
     </div>
   </header>
 
@@ -550,7 +565,7 @@ html{scroll-padding-top:165px}body{overflow-x:hidden}
   </section>
 
   <!-- ═══ A CLÍNICA ═══ -->
-  <section id="blog" class="py-20 px-6 bg-sand/30"><div class="max-w-6xl mx-auto text-center"><div class="reveal"><span class="text-primary uppercase text-sm font-bold tracking-widest">Informação em saúde</span><h2 class="text-slate-900 text-4xl font-bold mt-4 mb-6">Blog e atividades</h2></div><p class="max-w-2xl mx-auto text-lg text-gray-custom mb-7 reveal">Conheça os artigos da Dra. Ivanilde sobre diabetes, tireoide, menopausa, obesidade e saúde óssea, além de encontros científicos e ações educativas.</p><a href="blog.html" class="inline-block bg-primary text-white py-4 px-7 rounded-xl hover:bg-primary/90 font-bold transition-all">Ver artigos, eventos e ações →</a></div></section><section class="py-24 px-6 lg:px-12 bg-white" id="locais">
+  <section id="entrevistas" class="py-20 px-6 bg-sand/30"><div class="max-w-6xl mx-auto text-center"><div class="reveal"><span class="text-primary uppercase text-sm font-bold tracking-widest">Informação em saúde</span><h2 class="text-slate-900 text-4xl font-bold mt-4 mb-6">Entrevistas e informação em saúde</h2></div><div class="press-grid"><a class="press-item reveal" href="https://www.youtube.com/watch?v=v9ERqRnC6PE" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/v9ERqRnC6PE/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>Entrevista · 6:38</small><h3>Diabetes: conheça os principais mitos sobre a doença</h3><b>Assistir no YouTube ↗</b></div></a><a class="press-item reveal" href="https://www.youtube.com/shorts/S3fOIz9Bjf8" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/S3fOIz9Bjf8/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>TV Guararapes · 1:29</small><h3>Canetas emagrecedoras: por quanto tempo é preciso usar?</h3><b>Assistir no YouTube ↗</b></div></a><a class="press-item reveal" href="https://www.youtube.com/shorts/1QLdUmg9sys" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/1QLdUmg9sys/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>TV Guararapes · 1:26</small><h3>O impacto das canetas emagrecedoras no tratamento da obesidade</h3><b>Assistir no YouTube ↗</b></div></a></div><p class="max-w-2xl mx-auto text-lg text-gray-custom mb-7 reveal">Conheça os artigos da Dra. Ivanilde sobre diabetes, tireoide, menopausa, obesidade e saúde óssea, além de encontros científicos e ações educativas.</p><a href="blog.html" class="inline-block bg-primary text-white py-4 px-7 rounded-xl hover:bg-primary/90 font-bold transition-all">Ver artigos, eventos e ações →</a></div></section><section class="py-24 px-6 lg:px-12 bg-white" id="locais">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-2xl mx-auto text-center flex flex-col gap-5 mb-16 reveal">
         <span class="text-primary font-bold uppercase tracking-widest text-xs">Nosso Ambiente</span>
@@ -698,7 +713,7 @@ html{scroll-padding-top:165px}body{overflow-x:hidden}
           <li><a href="https://www.escavador.com/sobre/9599033/ivanilde-vasconcelos-cavalcanti" target="_blank"
               class="hover:text-primary transition-colors">Sobre Dra. Ivanilde</a></li>
           <li><a href="especialidades.html" class="hover:text-primary transition-colors">Áreas de Atuação</a></li>
-          <li><a href="blog.html">Blog e atividades</a></li><li><a href="index.html#blog">Artigos e eventos</a></li><li><a href="index.html#locais" class="hover:text-primary transition-colors">Locais de Atendimento</a></li>
+          <li><a href="blog.html">Blog e atividades</a></li><li><a href="index.html#entrevistas">Entrevistas</a></li><li><a href="index.html#locais" class="hover:text-primary transition-colors">Locais de Atendimento</a></li>
           <li><a href="https://wa.me/5581996849482" target="_blank" class="hover:text-primary transition-colors">Agendar
               Consulta</a></li>
         </ul>
