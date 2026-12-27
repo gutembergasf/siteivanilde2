@@ -106,7 +106,7 @@
 <style>
 #mobile-menu{max-height:0;overflow:hidden;opacity:0;transition:max-height .4s,opacity .4s}
 #mobile-menu.open{opacity:1;max-height:65vh;overflow:auto}
-#header img{width:auto;max-width:min(68vw,360px);height:auto;max-height:144px}
+
 @media(max-width:1150px){#header .hidden.md\:flex{display:none}#header .md\:hidden{display:block}}
 @media(min-width:1151px){#header nav{gap:24px}}
 html{scroll-padding-top:165px}body{overflow-x:hidden}
@@ -117,7 +117,8 @@ html{scroll-padding-top:165px}body{overflow-x:hidden}
 .reading a,.summary a{color:#236e6e;text-decoration:underline;text-underline-offset:3px}
 .reading strong{color:#0f172a}
 @media(prefers-reduced-motion:reduce){.reveal,.reveal-left,.reveal-right{opacity:1!important;transform:none!important}*{transition:none!important;animation:none!important}}
-</style></head>
+</style><link rel="stylesheet" href="assets/brand.css" />
+</head>
 
 <body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
     <!-- Header -->
@@ -125,9 +126,8 @@ html{scroll-padding-top:165px}body{overflow-x:hidden}
     id="header">
     <div class="max-w-7xl mx-auto px-6 lg:px-12 h-36 flex items-center justify-between">
       <!-- Logo -->
-      <a href="index.html" class="flex items-center">
-        <img src="logo.png" alt="Dra. Ivanilde Cavalcanti - Endocrinologia e Metabologia"
-          class="h-36 w-auto object-contain" />
+      <a href="index.html" class="brand-home">
+        <img src="assets/ivanilde-marca.png" width="1950" height="424" fetchpriority="high" alt="Dra. Ivanilde Cavalcanti — Endocrinologia e Metabologia" />
       </a>
 
       <!-- Desktop nav -->
@@ -295,7 +295,7 @@ html{scroll-padding-top:165px}body{overflow-x:hidden}
     <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
       <div class="md:col-span-2">
         <div class="flex items-center mb-6">
-          <img src="logo.png" alt="Dra. Ivanilde Cavalcanti" class="h-14 w-auto object-contain brightness-0 invert" />
+          <img src="assets/ivanilde-marca.png" width="1950" height="424" alt="Dra. Ivanilde Cavalcanti" class="brand-footer" />
         </div>
         <p class="text-sm leading-relaxed max-w-sm mb-6">
           Compromisso com a sua saúde e bem-estar através de uma medicina moderna, ética e profundamente humana.

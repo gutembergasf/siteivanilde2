@@ -1,0 +1,17 @@
+/* Shared brand sizing for the full site. */
+#header .brand-home { display:flex; align-items:center; flex:none; width:320px; }
+#header .brand-home img, footer .brand-footer {
+  display:block; height:auto; max-width:100%; object-fit:contain;
+}
+#header .brand-home img { width:100%; }
+footer .brand-footer { width:206px; filter:brightness(0) invert(1); }
+@media (max-width:1150px) {
+  #header > div:first-child { padding-inline:16px; height:108px; gap:10px; }
+  #header .brand-home { width:min(324px, calc(100% - 54px)); }
+  #header #menu-btn { flex:0 0 44px; width:44px; min-height:44px; }
+  html { scroll-padding-top:116px; }
+}
+@media (max-width:480px) {
+  #header > div:first-child { height:94px; }
+  html { scroll-padding-top:102px; }
+}
