@@ -141,7 +141,38 @@
     }
   </style>
   <!-- Google Ads: rastreamento de conversões (WhatsApp + Doctoralia) -->
+  <link rel="canonical" href="https://www.ivanildecavalcanti.com.br/">
   <script src="assets/analytics.js" defer></script>
+<style>
+#mobile-menu{max-height:0;overflow:hidden;opacity:0;transition:max-height .4s,opacity .4s}
+#mobile-menu.open{opacity:1;max-height:65vh;overflow:auto}
+
+@media(max-width:1150px){#header .hidden.md\:flex{display:none}#header .md\:hidden{display:block}}
+@media(min-width:1151px){#header nav{gap:24px}}
+html{scroll-padding-top:165px}body{overflow-x:hidden}
+.reading p,.reading li,.summary{text-align:justify;hyphens:auto;overflow-wrap:anywhere;color:#616160}
+.reading p,.reading li{margin:0 0 1em;font-size:18px;line-height:1.62}
+.reading h2{font-size:clamp(26px,3vw,32px);font-weight:700;line-height:1.22;margin:1.25em 0 .55em;color:#0f172a}
+.reading li{margin-left:1.2em;list-style:disc}
+.reading a,.summary a{color:#236e6e;text-decoration:underline;text-underline-offset:3px}
+.reading strong{color:#0f172a}
+@media(prefers-reduced-motion:reduce){.reveal,.reveal-left,.reveal-right{opacity:1!important;transform:none!important}*{transition:none!important;animation:none!important}}
+</style><style>
+.press-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;margin:36px auto 42px;text-align:left}
+.press-item{display:flex;align-items:center;overflow:hidden;background:white;border-radius:16px;box-shadow:0 6px 22px #0f172a0a}
+.press-item:first-child{display:block;grid-row:span 2}
+.press-cover{position:relative;flex:0 0 36%;align-self:stretch;overflow:hidden;background:#163c43;min-height:195px}
+.press-item:first-child .press-cover{aspect-ratio:16/9;min-height:0}
+.press-cover img{position:absolute;width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.press-cover span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#339999;color:white;font-size:20px;line-height:52px;text-align:center;width:52px;border-radius:50%;box-shadow:0 4px 20px #0003}
+.press-item:hover img,.photos a:hover img{transform:scale(1.05)}
+.press-text{padding:clamp(16px,2vw,30px)}
+.press-text small{letter-spacing:.09em;font-size:12px;text-transform:uppercase;font-weight:700;color:#267574}
+.press-text h3{font-size:clamp(20px,1.7vw,24px);line-height:1.2;margin:10px 0 14px;font-weight:700;color:#0f172a}
+.press-item:first-child h3{font-size:clamp(23px,2vw,30px)}
+.press-text b{font-size:15px;color:#267574}
+@media(max-width:920px){.press-grid{grid-template-columns:1fr;max-width:610px}.press-item:not(:first-child) .press-cover{flex-basis:32%}}
+</style><link rel="stylesheet" href="assets/brand.css" />
 </head>
 
 <body class="bg-background-light text-gray-custom">
@@ -151,9 +182,8 @@
     id="header">
     <div class="max-w-7xl mx-auto px-6 lg:px-12 h-36 flex items-center justify-between">
       <!-- Logo -->
-      <a href="index.html" class="flex items-center">
-        <img src="logo.png" alt="Dra. Ivanilde Cavalcanti - Endocrinologia e Metabologia"
-          class="h-36 w-auto object-contain" />
+      <a href="index.html" class="brand-home">
+        <img src="assets/ivanilde-marca.png" width="1950" height="424" fetchpriority="high" alt="Dra. Ivanilde Cavalcanti — Endocrinologia e Metabologia" />
       </a>
 
       <!-- Desktop nav -->
@@ -162,7 +192,7 @@
         <a href="sobre.html" class="text-sm font-medium hover:text-primary transition-colors">Sobre Ivanilde</a>
         <a href="especialidades.html" class="text-sm font-medium hover:text-primary transition-colors">Áreas de
           Atuação</a>
-      </nav>
+      <a href="blog.html" class="text-sm font-medium hover:text-primary">Blog</a></nav>
 
       <div class="hidden md:flex items-center gap-4">
         <a href="https://www.instagram.com/ivanildecavalcanti.endocrino/" target="_blank" rel="noopener"
@@ -205,9 +235,10 @@
           <span class="material-symbols-outlined text-lg">calendar_month</span>
           Agendar Consulta
         </a>
-      </nav>
+      <a class="mobile-link px-3 py-3" href="blog.html">Blog</a><a class="mobile-link px-3 py-3" href="index.html#entrevistas">Entrevistas</a><a class="mobile-link px-3 py-3" href="index.html#locais">Locais de atendimento</a></nav>
     </div>
   </header>
+<main>
 
   <!-- ═══ HERO ═══ -->
   <section class="relative overflow-hidden bg-sand/20 pt-16 pb-24 px-6 lg:px-12">
@@ -334,6 +365,57 @@
       </div>
     </div>
   </section>
+
+
+  <section id="depoimentos" aria-labelledby="titulo-depoimentos" class="bg-background-light px-6 py-12 md:py-16">
+    <div class="mx-auto max-w-6xl">
+      <div class="reveal text-center">
+        <span class="font-bold uppercase tracking-widest text-xs" style="color:#226e6e">Doctoralia</span>
+        <h2 id="titulo-depoimentos" class="text-3xl md:text-4xl font-bold text-slate-900 mt-3 mb-4">O que dizem os pacientes</h2>
+        <a class="inline-flex flex-wrap items-center justify-center gap-3 text-lg text-slate-900 hover:underline underline-offset-4" href="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti#profile-reviews" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true" class="text-primary tracking-widest" id="review-stars">★★★★★</span>
+          <strong id="review-rating">5,0 de 5</strong><span aria-hidden="true">·</span><span id="review-count">176 opiniões</span>
+        </a>
+        <p id="review-date" class="text-sm mt-1">Conferido na Doctoralia em 27/12/2026</p>
+      </div>
+      <div class="grid gap-4 md:grid-cols-3 my-6">
+        <figure class="reveal bg-white rounded-xl border border-sand/60 px-6 py-5 shadow-sm flex flex-col gap-3">
+          <blockquote cite="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti#profile-reviews" class="grow text-base text-slate-900 leading-relaxed"><p style="text-align:justify;hyphens:auto"><span class="text-primary font-bold" aria-hidden="true">“</span>Muito atenciosa, humana e cuidadosa.”</p></blockquote>
+          <figcaption class="text-sm text-gray-custom"><time datetime="2026-12">Dezembro de 2026</time></figcaption>
+        </figure>
+        <figure class="reveal bg-white rounded-xl border border-sand/60 px-6 py-5 shadow-sm flex flex-col gap-3">
+          <blockquote cite="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti#profile-reviews" class="grow text-base text-slate-900 leading-relaxed"><p style="text-align:justify;hyphens:auto"><span class="text-primary font-bold" aria-hidden="true">“</span>A dra me atendeu com muito profissionalismo […]”</p></blockquote>
+          <figcaption class="text-sm text-gray-custom"><time datetime="2026-12">Dezembro de 2026</time></figcaption>
+        </figure>
+        <figure class="reveal bg-white rounded-xl border border-sand/60 px-6 py-5 shadow-sm flex flex-col gap-3">
+          <blockquote cite="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti#profile-reviews" class="grow text-base text-slate-900 leading-relaxed"><p style="text-align:justify;hyphens:auto"><span class="text-primary font-bold" aria-hidden="true">“</span>Muito atenciosa. Busca saber todas as informações.”</p></blockquote>
+          <figcaption class="text-sm text-gray-custom"><time datetime="2026-11">Novembro de 2026</time></figcaption>
+        </figure>
+      </div>
+      <div class="flex flex-wrap justify-center items-center gap-x-7 gap-y-2">
+        <a class="inline-flex items-center px-5 py-3 rounded-xl font-bold text-white transition-colors" style="background:#226e6e" href="https://www.doctoralia.com.br/adicionar-opiniao/ivanilde-cavalcanti" target="_blank" rel="noopener noreferrer">Avaliar na Doctoralia ↗</a>
+        <a class="font-bold py-3 hover:underline underline-offset-4" style="color:#226e6e" href="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti#profile-reviews" target="_blank" rel="noopener noreferrer">Ler todas as opiniões ↗</a>
+      </div>
+    </div>
+  </section>
+  <script>
+    (async () => {
+      try {
+        const response=await fetch('/api/doctoralia');
+        if(!response.ok) return;
+        const {rating,count,checkedAt,source}=await response.json();
+        if(source!=='profile') return;
+        const when=new Date(checkedAt);
+        if(!(rating>0 && rating<=5 && Number.isSafeInteger(count) && count>0 && Number.isFinite(when.getTime()))) return;
+        const date=when.toLocaleDateString('pt-BR',{timeZone:'America/Recife'});
+        document.getElementById('review-date').textContent='Dados da Doctoralia em '+date;
+        document.getElementById('review-rating').textContent=rating.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:2})+' de 5';
+        document.getElementById('review-count').textContent=count.toLocaleString('pt-BR')+(count===1?' opinião':' opiniões');
+        document.getElementById('review-stars').textContent=rating===5?'★★★★★':'★';
+      } catch { /* Keep the dated, verified values when offline. */ }
+    })();
+  </script>
+  <section id="entrevistas" class="py-20 px-6 bg-sand/30"><div class="max-w-6xl mx-auto text-center"><div class="reveal"><span class="text-primary uppercase text-sm font-bold tracking-widest">Informação em saúde</span><h2 class="text-slate-900 text-4xl font-bold mt-4 mb-6">Entrevistas e informação em saúde</h2></div><div class="press-grid"><a class="press-item reveal" href="https://www.youtube.com/watch?v=v9ERqRnC6PE" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/v9ERqRnC6PE/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>Entrevista · 6:38</small><h3>Diabetes: conheça os principais mitos sobre a doença</h3><b>Assistir no YouTube ↗</b></div></a><a class="press-item reveal" href="https://www.youtube.com/shorts/S3fOIz9Bjf8" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/S3fOIz9Bjf8/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>TV Guararapes · 1:29</small><h3>Canetas emagrecedoras: por quanto tempo é preciso usar?</h3><b>Assistir no YouTube ↗</b></div></a><a class="press-item reveal" href="https://www.youtube.com/shorts/1QLdUmg9sys" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/1QLdUmg9sys/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>TV Guararapes · 1:26</small><h3>O impacto das canetas emagrecedoras no tratamento da obesidade</h3><b>Assistir no YouTube ↗</b></div></a></div><p class="max-w-2xl mx-auto text-lg text-gray-custom mb-7 reveal">Conheça os artigos da Dra. Ivanilde sobre diabetes, tireoide, menopausa, obesidade e saúde óssea, além de encontros científicos e ações educativas.</p><a href="blog.html" class="inline-block bg-primary text-white py-4 px-7 rounded-xl hover:bg-primary/90 font-bold transition-all">Ver artigos, eventos e ações →</a></div></section>
 
   <!-- ═══ ESPECIALIDADES ═══ -->
   <section class="py-24 px-6 lg:px-12 bg-background-light" id="especialidades">
@@ -540,21 +622,20 @@
     <div class="max-w-7xl mx-auto">
       <div class="max-w-2xl mx-auto text-center flex flex-col gap-5 mb-16 reveal">
         <span class="text-primary font-bold uppercase tracking-widest text-xs">Nosso Ambiente</span>
-        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Sofisticação em cada detalhe</h2>
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Locais de atendimento</h2>
         <p class="text-gray-custom leading-relaxed">
-          Acreditamos que o processo de cura começa no momento em que você atravessa nossas portas. Atendemos em dois
-          endereços em Recife, cada um combinando uma atmosfera serena com infraestrutura médica de ponta.
+          Atendimento em duas clínicas no RioMar Trade Center, no Pina, em Recife.
         </p>
       </div>
 
       <div class="grid md:grid-cols-2 gap-10 lg:gap-14">
-        <!-- Local 1: Hospital Português -->
+        <!-- Local 1: Clínica Radici -->
         <div class="flex flex-col gap-8 reveal-left">
           <div class="flex justify-center">
             <div class="relative">
               <div class="absolute -inset-3 bg-sand/50 rounded-2xl -z-10"></div>
               <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
-                <img src="dra-ivanilde-nova.jpg" alt="Hospital Português — Clínica RCDB, Recife"
+                <img src="dra-ivanilde-nova.jpg" alt="Dra. Ivanilde Cavalcanti"
                   class="w-full h-full object-cover object-center aspect-[4/5]" loading="lazy" />
               </div>
             </div>
@@ -565,9 +646,8 @@
                 <span class="material-symbols-outlined">location_on</span>
               </div>
               <div>
-                <p class="font-bold text-slate-900">Hospital Português — Clínica RCDB</p>
-                <p class="text-gray-custom text-sm">Av. Gov. Agamenon Magalhães, 4760 — Real Cirurgia Bariátrica e
-                  Digestiva<br />Paissandu, Recife - PE</p>
+                <p class="font-bold text-slate-900">Clínica Radici — RioMar Trade Center</p>
+                <p class="text-gray-custom text-sm">Av. República do Líbano, 256 — Torre 5, salas 503 e 505<br>Pina, Recife - PE</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
@@ -576,10 +656,10 @@
               </div>
               <div>
                 <p class="font-bold text-slate-900">Horário de Atendimento</p>
-                <p class="text-gray-custom text-sm">Segunda-feira: 13:00–19:00 &nbsp;|&nbsp; Quinta-feira: 13:00–19:00</p>
+                <p class="text-gray-custom text-sm">Segunda-feira, das 14h às 18h</p>
               </div>
             </div>
-            <a href="https://maps.google.com/?q=Hospital+Portugu%C3%AAs+Av.+Gov.+Agamenon+Magalh%C3%A3es+4760+Recife+PE"
+            <a href="https://maps.google.com/?q=RioMar+Trade+Center+Torre+5+Recife"
               target="_blank" rel="noopener"
               class="inline-flex items-center gap-2 text-primary font-bold text-sm hover:text-primary/80 transition-colors">
               <span class="material-symbols-outlined text-lg">map</span>
@@ -616,7 +696,7 @@
               </div>
               <div>
                 <p class="font-bold text-slate-900">Horário de Atendimento</p>
-                <p class="text-gray-custom text-sm">Sexta-feira: 08:00–13:00</p>
+                <p class="text-gray-custom text-sm">Quinta e sexta-feira, das 8h às 13h</p>
               </div>
             </div>
             <a href="https://maps.google.com/?q=Cl%C3%ADnica+Lunes+Av.+Rep%C3%BAblica+do+L%C3%ADbano+251+Torre+4+Pina+Recife+PE"
@@ -654,11 +734,12 @@
   </section>
 
   <!-- ═══ FOOTER ═══ -->
-  <footer class="bg-slate-900 text-slate-300 py-16 px-6 lg:px-12" id="footer">
+  </main>
+<footer class="bg-slate-900 text-slate-300 py-16 px-6 lg:px-12" id="footer">
     <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
       <div class="md:col-span-2">
         <div class="flex items-center mb-6">
-          <img src="logo.png" alt="Dra. Ivanilde Cavalcanti" class="h-14 w-auto object-contain brightness-0 invert" />
+          <img src="assets/ivanilde-marca.png" width="1950" height="424" alt="Dra. Ivanilde Cavalcanti" class="brand-footer" />
         </div>
         <p class="text-sm leading-relaxed max-w-sm mb-6">
           Compromisso com a sua saúde e bem-estar através de uma medicina moderna, ética e profundamente humana.
@@ -686,7 +767,7 @@
           <li><a href="https://www.escavador.com/sobre/9599033/ivanilde-vasconcelos-cavalcanti" target="_blank"
               class="hover:text-primary transition-colors">Sobre Dra. Ivanilde</a></li>
           <li><a href="especialidades.html" class="hover:text-primary transition-colors">Áreas de Atuação</a></li>
-          <li><a href="index.html#locais" class="hover:text-primary transition-colors">Locais de Atendimento</a></li>
+          <li><a href="blog.html">Blog e atividades</a></li><li><a href="index.html#entrevistas">Entrevistas</a></li><li><a href="index.html#locais" class="hover:text-primary transition-colors">Locais de Atendimento</a></li>
           <li><a href="https://wa.me/5581996849482" target="_blank" class="hover:text-primary transition-colors">Agendar
               Consulta</a></li>
         </ul>
@@ -701,15 +782,12 @@
           </li>
           <li class="flex items-start gap-3">
             <span class="material-symbols-outlined text-primary text-sm mt-0.5">location_on</span>
-            <span><strong class="text-white font-bold">Hospital Português — Clínica RCDB</strong><br />Av. Gov. Agamenon
-              Magalhães, 4760<br />Paissandu, Recife - PE<br /><span class="text-slate-500">Seg. e Qui.:
-                13:00–19:00</span></span>
+            <span><strong class="text-white font-bold">Clínica Radici — RioMar Trade Center</strong><br>Av. República do Líbano, 256 — Torre 5, salas 503 e 505<br>Pina, Recife - PE<br><span class="text-slate-300">Segunda, 14h às 18h</span></span>
           </li>
           <li class="flex items-start gap-3">
             <span class="material-symbols-outlined text-primary text-sm mt-0.5">location_on</span>
             <span><strong class="text-white font-bold">Clínica Lunes — RioMar Trade Center</strong><br />Av. República do
-              Líbano, 251 — Torre 4, Sala 1813<br />Pina, Recife - PE<br /><span class="text-slate-500">Sex.:
-                08:00–13:00</span></span>
+              Líbano, 251 — Torre 4, Sala 1813<br />Pina, Recife - PE<br /><span class="text-slate-300">Quinta e sexta, 8h às 13h</span></span>
           </li>
         </ul>
       </div>

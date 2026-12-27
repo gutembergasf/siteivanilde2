@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Osteoporose após a menopausa: quando fazer densitometria e como prevenir fraturas? | Dra. Ivanilde Cavalcanti</title>
+  <meta name="description" content="Entenda por que a menopausa aumenta a atenção à saúde óssea, quando a densitometria pode ser indicada e como reduzir o risco de fraturas.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#339999",
+            "sand": "#F5E4D4",
+            "gray-custom": "#616160",
+            "background-light": "#f6f8f8",
+            "background-dark": "#141e1e",
+          },
+          fontFamily: {
+            "display": ["Newsreader", "serif"],
+            "sans": ["Newsreader", "serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Newsreader', serif;
+      color: #616160;
+    }
+
+    /* Reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-36px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(36px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.visible,
+    .reveal-left.visible,
+    .reveal-right.visible {
+      opacity: 1;
+      transform: translate(0);
+    }
+
+    /* Mobile menu */
+    #mobile-menu {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height .4s ease, opacity .4s ease;
+    }
+
+    #mobile-menu.open {
+      max-height: 400px;
+      opacity: 1;
+    }
+
+    /* WhatsApp FAB — anéis animados nos pseudo-elementos (não no botão,
+       para não sobrescrever o hover:scale do Tailwind) */
+    .wa-fab::before,
+    .wa-fab::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      border: 2px solid rgba(37, 211, 102, .55);
+      animation: wa-ring 2.6s ease-out infinite;
+      pointer-events: none;
+    }
+
+    .wa-fab::after {
+      animation-delay: 1.3s;
+    }
+
+    @keyframes wa-ring {
+      0% {
+        transform: scale(1);
+        opacity: .7;
+      }
+
+      70% {
+        transform: scale(1.55);
+        opacity: 0;
+      }
+
+      100% {
+        transform: scale(1.55);
+        opacity: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .wa-fab::before,
+      .wa-fab::after {
+        animation: none;
+      }
+    }
+
+    /* Specialty card */
+    .sp-card {
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .sp-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 36px rgba(51, 153, 153, .12);
+    }
+  </style>
+  <!-- Google Ads: rastreamento de conversões (WhatsApp + Doctoralia) -->
+  <link rel="canonical" href="https://www.ivanildecavalcanti.com.br/osteoporose-menopausa-densitometria-prevencao-fraturas.html">
+  <script src="assets/analytics.js" defer></script>
+<style>
+#mobile-menu{max-height:0;overflow:hidden;opacity:0;transition:max-height .4s,opacity .4s}
+#mobile-menu.open{opacity:1;max-height:65vh;overflow:auto}
+
+@media(max-width:1150px){#header .hidden.md\:flex{display:none}#header .md\:hidden{display:block}}
+@media(min-width:1151px){#header nav{gap:24px}}
+html{scroll-padding-top:165px}body{overflow-x:hidden}
+.reading p,.reading li,.summary{text-align:justify;hyphens:auto;overflow-wrap:anywhere;color:#616160}
+.reading p,.reading li{margin:0 0 1em;font-size:18px;line-height:1.62}
+.reading h2{font-size:clamp(26px,3vw,32px);font-weight:700;line-height:1.22;margin:1.25em 0 .55em;color:#0f172a}
+.reading li{margin-left:1.2em;list-style:disc}
+.reading a,.summary a{color:#236e6e;text-decoration:underline;text-underline-offset:3px}
+.reading strong{color:#0f172a}
+@media(prefers-reduced-motion:reduce){.reveal,.reveal-left,.reveal-right{opacity:1!important;transform:none!important}*{transition:none!important;animation:none!important}}
+</style><link rel="stylesheet" href="assets/brand.css" />
+</head>
+
+<body class="bg-background-light text-gray-custom">
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="sticky top-0 z-50 w-full bg-background-light/95 backdrop-blur-sm border-b border-primary/10"
+    id="header">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 h-36 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="index.html" class="brand-home">
+        <img src="assets/ivanilde-marca.png" width="1950" height="424" fetchpriority="high" alt="Dra. Ivanilde Cavalcanti — Endocrinologia e Metabologia" />
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden md:flex items-center gap-10">
+        <a href="index.html" class="text-sm font-medium hover:text-primary">Início</a>
+        <a href="sobre.html" class="text-sm font-medium hover:text-primary transition-colors">Sobre Ivanilde</a>
+        <a href="especialidades.html" class="text-sm font-medium hover:text-primary transition-colors">Áreas de
+          Atuação</a>
+      <a href="blog.html" class="text-sm font-semibold text-primary border-b-2 border-primary pb-1">Blog</a></nav>
+
+      <div class="hidden md:flex items-center gap-4">
+        <a href="https://www.instagram.com/ivanildecavalcanti.endocrino/" target="_blank" rel="noopener"
+          aria-label="Instagram da Dra. Ivanilde"
+          class="w-11 h-11 rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-white transition-all flex items-center justify-center">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.266.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+          </svg>
+        </a>
+        <a href="https://wa.me/5581996849482" target="_blank"
+          class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2 transition-all shadow-sm">
+          <span class="material-symbols-outlined text-lg">calendar_month</span>
+          Agendar Consulta
+        </a>
+      </div>
+
+      <!-- Mobile button -->
+      <button id="menu-btn" class="md:hidden p-2 rounded-lg hover:bg-primary/10 transition-colors" aria-label="Menu">
+        <span class="material-symbols-outlined text-slate-900 text-2xl" id="menu-icon">menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile nav -->
+    <div id="mobile-menu" class="md:hidden bg-white border-t border-slate-100">
+      <nav class="flex flex-col px-4 py-4 gap-1">
+        <a href="index.html"
+          class="mobile-link px-3 py-3 rounded-lg text-slate-700 font-medium hover:bg-sand/40 hover:text-primary transition-all">Início</a>
+        <a href="sobre.html"
+          class="mobile-link px-3 py-3 rounded-lg text-slate-700 font-medium hover:bg-sand/40 hover:text-primary transition-all">Sobre
+          Ivanilde</a>
+        <a href="especialidades.html"
+          class="mobile-link px-3 py-3 rounded-lg text-slate-700 font-medium hover:bg-sand/40 hover:text-primary transition-all">Áreas
+          de Atuação</a>
+        <a href="https://www.instagram.com/ivanildecavalcanti.endocrino/" target="_blank" rel="noopener"
+          class="mobile-link px-3 py-3 rounded-lg text-slate-700 font-medium hover:bg-sand/40 hover:text-primary transition-all">Instagram</a>
+
+        <a href="https://wa.me/5581996849482" target="_blank"
+          class="mt-2 flex items-center justify-center gap-2 bg-primary text-white px-5 py-3 rounded-xl font-bold hover:bg-primary/90 transition-all">
+          <span class="material-symbols-outlined text-lg">calendar_month</span>
+          Agendar Consulta
+        </a>
+      <a class="mobile-link px-3 py-3" href="blog.html">Blog</a><a class="mobile-link px-3 py-3" href="index.html#entrevistas">Entrevistas</a><a class="mobile-link px-3 py-3" href="index.html#locais">Locais de atendimento</a></nav>
+    </div>
+  </header><main><section class="bg-sand/30 text-center px-6 py-12"><div class="reveal max-w-4xl mx-auto"><a class="text-primary font-semibold block mb-6" href="blog.html">← Voltar ao blog</a><span class="text-primary font-bold uppercase tracking-widest text-sm">Saúde óssea</span><h1 class="my-5 font-bold text-slate-900 text-4xl md:text-[54px] leading-tight">Osteoporose após a menopausa: quando fazer densitometria e como prevenir fraturas?</h1><p class="text-gray-custom text-lg">Dra. Ivanilde Cavalcanti</p></div></section><article class="reading mx-auto max-w-[828px] px-6 py-12"><h2 class="reveal">Por que os ossos merecem atenção depois da menopausa?</h2><p class="reveal">A redução dos níveis de estrogênio associada à menopausa pode acelerar a perda óssea. A osteoporose compromete a resistência do esqueleto, aumentando o risco de fraturas. É uma condição que pode permanecer silenciosa durante anos. Uma fratura após uma queda de pequena altura, por exemplo, pode ser o primeiro sinal de fragilidade óssea.</p><p class="reveal">Em vez de esperar dor ou fratura, é importante identificar fatores que aumentam o risco e discutir formas de prevenção.</p><h2 class="reveal">Quando realizar a densitometria óssea?</h2><p class="reveal">A densitometria mede a densidade mineral óssea, geralmente em regiões como coluna lombar e quadril. A SBEM orienta atenção especial a mulheres a partir dos 65 anos, homens a partir dos 70 anos e pessoas com fatores de risco, como menopausa precoce, fratura prévia por fragilidade ou uso prolongado de corticoides.</p><p class="reveal">Em mulheres mais jovens, a necessidade de investigar depende do contexto clínico. Além dos resultados da densitometria, ferramentas como o FRAX podem auxiliar na estimativa de risco de fratura e orientar a decisão terapêutica. <a target="_blank" rel="noopener" href="https://www.endocrino.org.br/noticias/dia-mundial-da-osteoporose-diagnostico-tratamento-e-acesso-ao-sus/">SBEM — diagnóstico e tratamento da osteoporose</a>.</p><h2 class="reveal">Como proteger a saúde óssea no dia a dia?</h2><ul class="reveal"><li>Praticar exercícios de força e atividades que ajudem a manter equilíbrio e mobilidade, adaptados à capacidade individual.</li><li>Garantir ingestão adequada de cálcio e vitamina D, avaliando necessidade de suplementação.</li><li>Evitar tabagismo e consumo excessivo de álcool.</li><li>Revisar fatores que favorecem quedas, como iluminação inadequada, obstáculos domésticos e medicamentos que afetam o equilíbrio.</li></ul><p class="reveal">Quando o risco de fraturas é elevado, hábitos saudáveis podem não ser suficientes. Existem tratamentos específicos, cuja escolha depende da avaliação clínica, risco de fraturas, função renal e outras condições. <a target="_blank" rel="noopener" href="https://www.gov.br/saude/pt-br/assuntos/pcdt/o/osteoporose/view">Ministério da Saúde — PCDT da osteoporose, atualização de 2026</a>.</p><h2 class="reveal">Perguntas frequentes</h2><p class="reveal"><strong>Osteopenia é o mesmo que osteoporose?</strong> Não. São categorias que ajudam a interpretar a densidade mineral óssea. O risco individual não depende exclusivamente do laudo da densitometria.</p><p class="reveal"><strong>Suplementar cálcio resolve a osteoporose?</strong> Não necessariamente. A adequação nutricional é uma parte do cuidado, mas tratamentos específicos podem ser necessários para reduzir fraturas.</p><p class="reveal"><strong>Terapia hormonal da menopausa protege os ossos?</strong> Pode reduzir a perda óssea, mas não é indicada para todas as mulheres. A escolha exige avaliação de benefícios, riscos e alternativas.</p><p class="reveal">Prevenir fraturas ajuda a preservar autonomia, força e qualidade de vida durante o envelhecimento. </p><div class="border-t border-sand mt-10 pt-8"><a href="reposicao-hormonal-menopausa-beneficios-riscos.html">Leia também → Reposição hormonal na menopausa: quando é indicada e quais são os benefícios e riscos?</a></div></article></main><footer class="bg-slate-900 text-slate-300 py-16 px-6 lg:px-12" id="footer">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+      <div class="md:col-span-2">
+        <div class="flex items-center mb-6">
+          <img src="assets/ivanilde-marca.png" width="1950" height="424" alt="Dra. Ivanilde Cavalcanti" class="brand-footer" />
+        </div>
+        <p class="text-sm leading-relaxed max-w-sm mb-6">
+          Compromisso com a sua saúde e bem-estar através de uma medicina moderna, ética e profundamente humana.
+        </p>
+        <div class="flex gap-4">
+          <a href="https://www.instagram.com/ivanildecavalcanti.endocrino/" target="_blank" aria-label="Instagram"
+            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.266.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+            </svg>
+          </a>
+          <a href="https://wa.me/5581996849482" target="_blank" aria-label="WhatsApp"
+            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-[#25D366] transition-colors">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path
+                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6">Links Rápidos</h4>
+        <ul class="space-y-4 text-sm">
+          <li><a href="https://www.escavador.com/sobre/9599033/ivanilde-vasconcelos-cavalcanti" target="_blank"
+              class="hover:text-primary transition-colors">Sobre Dra. Ivanilde</a></li>
+          <li><a href="especialidades.html" class="hover:text-primary transition-colors">Áreas de Atuação</a></li>
+          <li><a href="blog.html">Blog e atividades</a></li><li><a href="index.html#entrevistas">Entrevistas</a></li><li><a href="index.html#locais" class="hover:text-primary transition-colors">Locais de Atendimento</a></li>
+          <li><a href="https://wa.me/5581996849482" target="_blank" class="hover:text-primary transition-colors">Agendar
+              Consulta</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6">Contato</h4>
+        <ul class="space-y-4 text-sm">
+          <li class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary text-sm">call</span>
+            <a href="https://wa.me/5581996849482" target="_blank" class="hover:text-primary transition-colors">(81)
+              99684-9482</a>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-sm mt-0.5">location_on</span>
+            <span><strong class="text-white font-bold">Clínica Radici — RioMar Trade Center</strong><br>Av. República do Líbano, 256 — Torre 5, salas 503 e 505<br>Pina, Recife - PE<br><span class="text-slate-300">Segunda, 14h às 18h</span></span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-sm mt-0.5">location_on</span>
+            <span><strong class="text-white font-bold">Clínica Lunes — RioMar Trade Center</strong><br />Av. República do
+              Líbano, 251 — Torre 4, Sala 1813<br />Pina, Recife - PE<br /><span class="text-slate-300">Quinta e sexta, 8h às 13h</span></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div
+      class="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+      <p>© 2026 Dra. Ivanilde Cavalcanti. Todos os direitos reservados.</p>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-white transition-colors">Política de Privacidade</a>
+        <a href="#" class="hover:text-white transition-colors">Termos de Uso</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a class="wa-fab fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all group"
+    href="https://wa.me/5581996849482" target="_blank" aria-label="WhatsApp">
+    <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
+      <path
+        d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+    </svg>
+    <span
+      class="absolute right-full mr-4 bg-white text-slate-900 px-4 py-2 rounded-lg text-sm font-bold shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+      Fale comigo no WhatsApp
+    </span>
+  </a>
+
+  <script>
+    // Mobile menu
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    menuBtn.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('open');
+      menuIcon.textContent = open ? 'close' : 'menu';
+    });
+    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      menuIcon.textContent = 'menu';
+    }));
+
+    // Scroll reveal
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => obs.observe(el));
+
+    // Header shadow
+    window.addEventListener('scroll', () => {
+      document.getElementById('header').classList.toggle('shadow-md', window.scrollY > 10);
+    });
+  </script>
+</body>
+
+</html>
