@@ -94,40 +94,86 @@
         }
     </style>
     <!-- Google Ads: rastreamento de conversões (WhatsApp + Doctoralia) -->
-    <script src="assets/analytics.js" defer></script>
-</head>
+    <meta name="robots" content="noindex,nofollow">
+<style>
+#mobile-menu{max-height:0;overflow:hidden;opacity:0;transition:max-height .4s,opacity .4s}
+#mobile-menu.open{opacity:1;max-height:65vh;overflow:auto}
+#header img{width:auto;max-width:min(68vw,360px);height:auto;max-height:144px}
+@media(max-width:1150px){#header .hidden.md\:flex{display:none}#header .md\:hidden{display:block}}
+@media(min-width:1151px){#header nav{gap:24px}}
+html{scroll-padding-top:165px}body{overflow-x:hidden}
+.reading p,.reading li,.summary{text-align:justify;hyphens:auto;overflow-wrap:anywhere;color:#616160}
+.reading p,.reading li{margin:0 0 1em;font-size:18px;line-height:1.62}
+.reading h2{font-size:clamp(26px,3vw,32px);font-weight:700;line-height:1.22;margin:1.25em 0 .55em;color:#0f172a}
+.reading li{margin-left:1.2em;list-style:disc}
+.reading a,.summary a{color:#236e6e;text-decoration:underline;text-underline-offset:3px}
+.reading strong{color:#0f172a}
+@media(prefers-reduced-motion:reduce){.reveal,.reveal-left,.reveal-right{opacity:1!important;transform:none!important}*{transition:none!important;animation:none!important}}
+</style></head>
 
 <body class="bg-background-light dark:bg-background-dark text-custom-gray">
     <!-- Top Navigation Bar -->
-    <header class="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-md border-b border-sand/30 px-6 lg:px-20 py-5">
-        <div class="max-w-7xl mx-auto flex items-center justify-between">
-            <a href="index.html" class="flex items-center">
-                <img src="logo.png" alt="Dra. Ivanilde Cavalcanti - Endocrinologia e Metabologia"
-                    class="h-28 w-auto object-contain" />
-            </a>
-            <nav class="hidden md:flex items-center gap-10">
-                <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Início</a>
-                <a class="text-sm font-medium hover:text-primary transition-colors border-b-2 border-primary"
-                    href="especialidades.html">Áreas de Atuação</a>
-                <a class="text-sm font-medium hover:text-primary transition-colors" href="sobre.html">Sobre Ivanilde</a>
-            </nav>
-            <div class="flex items-center gap-4">
-                <a href="https://www.instagram.com/ivanildecavalcanti.endocrino/" target="_blank" rel="noopener"
-                    aria-label="Instagram da Dra. Ivanilde"
-                    class="w-11 h-11 rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-white transition-all flex items-center justify-center shrink-0">
-                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                        <path
-                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.266.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                    </svg>
-                </a>
-                <a href="https://wa.me/5581996849482" target="_blank"
-                    class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg font-bold text-sm transition-all shadow-sm flex items-center gap-2">
-                    <span class="material-symbols-outlined text-base">calendar_month</span>
-                    <span class="hidden sm:inline">Agendar Consulta</span>
-                </a>
-            </div>
-        </div>
-    </header>
+    <header class="sticky top-0 z-50 w-full bg-background-light/95 backdrop-blur-sm border-b border-primary/10"
+    id="header">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 h-36 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center">
+        <img src="logo.png" alt="Dra. Ivanilde Cavalcanti - Endocrinologia e Metabologia"
+          class="h-36 w-auto object-contain" />
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden md:flex items-center gap-10">
+        <a href="index.html" class="text-sm font-semibold text-primary border-b-2 border-primary pb-1">Início</a>
+        <a href="sobre.html" class="text-sm font-medium hover:text-primary transition-colors">Sobre Ivanilde</a>
+        <a href="especialidades.html" class="text-sm font-medium hover:text-primary transition-colors">Áreas de
+          Atuação</a>
+      <a href="blog.html" class="text-sm font-medium hover:text-primary">Blog</a></nav>
+
+      <div class="hidden md:flex items-center gap-4">
+        <a href="https://www.instagram.com/ivanildecavalcanti.endocrino/" target="_blank" rel="noopener"
+          aria-label="Instagram da Dra. Ivanilde"
+          class="w-11 h-11 rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-white transition-all flex items-center justify-center">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.266.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+          </svg>
+        </a>
+        <a href="https://wa.me/5581996849482" target="_blank"
+          class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2 transition-all shadow-sm">
+          <span class="material-symbols-outlined text-lg">calendar_month</span>
+          Agendar Consulta
+        </a>
+      </div>
+
+      <!-- Mobile button -->
+      <button id="menu-btn" class="md:hidden p-2 rounded-lg hover:bg-primary/10 transition-colors" aria-label="Menu">
+        <span class="material-symbols-outlined text-slate-900 text-2xl" id="menu-icon">menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile nav -->
+    <div id="mobile-menu" class="md:hidden bg-white border-t border-slate-100">
+      <nav class="flex flex-col px-4 py-4 gap-1">
+        <a href="index.html"
+          class="mobile-link px-3 py-3 rounded-lg text-slate-700 font-medium hover:bg-sand/40 hover:text-primary transition-all">Início</a>
+        <a href="sobre.html"
+          class="mobile-link px-3 py-3 rounded-lg text-slate-700 font-medium hover:bg-sand/40 hover:text-primary transition-all">Sobre
+          Ivanilde</a>
+        <a href="especialidades.html"
+          class="mobile-link px-3 py-3 rounded-lg text-slate-700 font-medium hover:bg-sand/40 hover:text-primary transition-all">Áreas
+          de Atuação</a>
+        <a href="https://www.instagram.com/ivanildecavalcanti.endocrino/" target="_blank" rel="noopener"
+          class="mobile-link px-3 py-3 rounded-lg text-slate-700 font-medium hover:bg-sand/40 hover:text-primary transition-all">Instagram</a>
+
+        <a href="https://wa.me/5581996849482" target="_blank"
+          class="mt-2 flex items-center justify-center gap-2 bg-primary text-white px-5 py-3 rounded-xl font-bold hover:bg-primary/90 transition-all">
+          <span class="material-symbols-outlined text-lg">calendar_month</span>
+          Agendar Consulta
+        </a>
+      <a class="mobile-link px-3 py-3" href="blog.html">Blog</a><a class="mobile-link px-3 py-3" href="index.html#blog">Artigos e eventos</a><a class="mobile-link px-3 py-3" href="index.html#locais">Locais de atendimento</a></nav>
+    </div>
+  </header>
     <main>
         <!-- Hero Section -->
         <section class="bg-sand/30 py-20 px-6 lg:px-20">
@@ -360,97 +406,111 @@
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgEna2rLaOtkNKD0V7KxA-J17AecXhkJWowyV_8CoSoob5gzko7qZvii0ytdGIr_8fXIH6yRdVAPcP9jCYIzyktY9SYn-jbMq-PWWUl1i3V0X1PElIdPU0hDk5nz8PA67Nw2wOJvvSe2mfcSThCPJhhDwSTfznaZSHNoYn7DNbJ1yyzOutAY67EftFBjlaM-3ymFCdID9f7w21PxncLb4nK6_qAWeWR84LdA_l67S0XvIOB17_4xq_2YjA4Oa1MH09tvoKQAEhjjU" />
         </section>
     </main>
-    <footer class="bg-slate-900 text-white py-16 px-6 lg:px-20 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
-            <!-- Social Media -->
-            <div class="col-span-1 md:col-span-2">
-                <p class="text-slate-400 max-w-sm mb-6 leading-relaxed">
-                    Especialista em Endocrinologia e Metabologia com foco em atendimento personalizado e medicina
-                    baseada em evidências.
-                </p>
-                <div class="flex gap-4">
-                    <!-- Instagram -->
-                    <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-[#E1306C] transition-colors"
-                        href="https://www.instagram.com/ivanildecavalcanti.endocrino/" aria-label="Instagram"
-                        target="_blank">
-                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                            <path
-                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.266.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                        </svg>
-                    </a>
-                    <!-- YouTube -->
-                    <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-[#FF0000] transition-colors"
-                        href="#" aria-label="YouTube" target="_blank">
-                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                            <path
-                                d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
-                        </svg>
-                    </a>
-                    <!-- Currículo -->
-                    <a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors"
-                        href="https://www.escavador.com/sobre/9599033/ivanilde-vasconcelos-cavalcanti" target="_blank"
-                        aria-label="Currículo">
-                        <span class="material-symbols-outlined text-xl">description</span>
-                    </a>
-                </div>
-            </div>
-            <!-- Links Rápidos -->
-            <div>
-                <h4 class="font-bold mb-6 text-sand">Links Rápidos</h4>
-                <ul class="space-y-4 text-slate-400 text-sm">
-                    <li><a class="hover:text-primary transition-colors"
-                            href="https://www.escavador.com/sobre/9599033/ivanilde-vasconcelos-cavalcanti"
-                            target="_blank">Sobre Dra. Ivanilde</a></li>
-                    <li><a class="hover:text-primary transition-colors" href="index.html#locais">Locais de Atendimento</a></li>
-                    <li><a class="hover:text-primary transition-colors" href="https://wa.me/5581996849482"
-                            target="_blank">Agendamento Online</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4 class="font-bold mb-6 text-sand">Contato</h4>
-                <ul class="space-y-4 text-slate-400 text-sm">
-                    <li class="flex items-start gap-3">
-                        <span class="material-symbols-outlined text-primary text-lg">location_on</span>
-                        <span><strong class="text-sand font-bold">Hospital Português — Clínica RCDB</strong><br />Av. Gov.
-                            Agamenon Magalhães, 4760<br />Paissandu, Recife - PE<br /><span class="text-slate-500">Seg. e
-                                Qui.: 13:00–19:00</span></span>
-                    </li>
-                    <li class="flex items-start gap-3">
-                        <span class="material-symbols-outlined text-primary text-lg">location_on</span>
-                        <span><strong class="text-sand font-bold">Clínica Lunes — RioMar Trade Center</strong><br />Av.
-                            República do Líbano, 251 — Torre 4, Sala 1813<br />Pina, Recife - PE<br /><span
-                                class="text-slate-500">Sex.: 08:00–13:00</span></span>
-                    </li>
-                    <li class="flex items-center gap-3">
-                        <span class="material-symbols-outlined text-primary text-lg">call</span>
-                        <a href="https://wa.me/5581996849482" target="_blank"
-                            class="hover:text-primary transition-colors">(81) 99684-9482</a>
-                    </li>
-                </ul>
-            </div>
+    <footer class="bg-slate-900 text-slate-300 py-16 px-6 lg:px-12" id="footer">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+      <div class="md:col-span-2">
+        <div class="flex items-center mb-6">
+          <img src="logo.png" alt="Dra. Ivanilde Cavalcanti" class="h-14 w-auto object-contain brightness-0 invert" />
         </div>
-        <div
-            class="max-w-7xl mx-auto border-t border-slate-800 mt-16 pt-8 flex flex-col md:row justify-between items-center text-xs text-slate-500">
-            <p>© 2024 Dra. Ivanilde Cavalcanti. Todos os direitos reservados.</p>
-            <div class="flex gap-6 mt-4 md:mt-0">
-                <a class="hover:text-white" href="#">Política de Privacidade</a>
-                <a class="hover:text-white" href="#">Termos de Uso</a>
-            </div>
-        </div>
-    </footer>
-
-    <!-- WhatsApp FAB -->
-    <a class="wa-fab fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all group"
-        href="https://wa.me/5581996849482" target="_blank" aria-label="WhatsApp">
-        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
-            <path
+        <p class="text-sm leading-relaxed max-w-sm mb-6">
+          Compromisso com a sua saúde e bem-estar através de uma medicina moderna, ética e profundamente humana.
+        </p>
+        <div class="flex gap-4">
+          <a href="https://www.instagram.com/ivanildecavalcanti.endocrino/" target="_blank" aria-label="Instagram"
+            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary transition-colors">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.266.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+            </svg>
+          </a>
+          <a href="https://wa.me/5581996849482" target="_blank" aria-label="WhatsApp"
+            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-[#25D366] transition-colors">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path
                 d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
-        </svg>
-        <span
-            class="absolute right-full mr-4 bg-white text-slate-900 px-4 py-2 rounded-lg text-sm font-bold shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
-            Fale comigo no WhatsApp
-        </span>
-    </a>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6">Links Rápidos</h4>
+        <ul class="space-y-4 text-sm">
+          <li><a href="https://www.escavador.com/sobre/9599033/ivanilde-vasconcelos-cavalcanti" target="_blank"
+              class="hover:text-primary transition-colors">Sobre Dra. Ivanilde</a></li>
+          <li><a href="especialidades.html" class="hover:text-primary transition-colors">Áreas de Atuação</a></li>
+          <li><a href="blog.html">Blog e atividades</a></li><li><a href="index.html#blog">Artigos e eventos</a></li><li><a href="index.html#locais" class="hover:text-primary transition-colors">Locais de Atendimento</a></li>
+          <li><a href="https://wa.me/5581996849482" target="_blank" class="hover:text-primary transition-colors">Agendar
+              Consulta</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6">Contato</h4>
+        <ul class="space-y-4 text-sm">
+          <li class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary text-sm">call</span>
+            <a href="https://wa.me/5581996849482" target="_blank" class="hover:text-primary transition-colors">(81)
+              99684-9482</a>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-sm mt-0.5">location_on</span>
+            <span><strong class="text-white font-bold">Clínica Radici — RioMar Trade Center</strong><br>Av. República do Líbano, 256 — Torre 5, salas 503 e 505<br>Pina, Recife - PE<br><span class="text-slate-300">Segunda, 14h às 18h</span></span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary text-sm mt-0.5">location_on</span>
+            <span><strong class="text-white font-bold">Clínica Lunes — RioMar Trade Center</strong><br />Av. República do
+              Líbano, 251 — Torre 4, Sala 1813<br />Pina, Recife - PE<br /><span class="text-slate-300">Quinta e sexta, 8h às 13h</span></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div
+      class="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+      <p>© 2026 Dra. Ivanilde Cavalcanti. Todos os direitos reservados.</p>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-white transition-colors">Política de Privacidade</a>
+        <a href="#" class="hover:text-white transition-colors">Termos de Uso</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a class="wa-fab fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all group"
+    href="https://wa.me/5581996849482" target="_blank" aria-label="WhatsApp">
+    <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
+      <path
+        d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+    </svg>
+    <span
+      class="absolute right-full mr-4 bg-white text-slate-900 px-4 py-2 rounded-lg text-sm font-bold shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+      Fale comigo no WhatsApp
+    </span>
+  </a>
+
+  <script>
+    // Mobile menu
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    menuBtn.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('open');
+      menuIcon.textContent = open ? 'close' : 'menu';
+    });
+    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      menuIcon.textContent = 'menu';
+    }));
+
+    // Scroll reveal
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => obs.observe(el));
+
+    // Header shadow
+    window.addEventListener('scroll', () => {
+      document.getElementById('header').classList.toggle('shadow-md', window.scrollY > 10);
+    });
+  </script>
 </body>
 
 </html>

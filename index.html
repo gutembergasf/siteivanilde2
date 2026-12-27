@@ -141,8 +141,22 @@
     }
   </style>
   <!-- Google Ads: rastreamento de conversões (WhatsApp + Doctoralia) -->
-  <script src="assets/analytics.js" defer></script>
-</head>
+  <meta name="robots" content="noindex,nofollow">
+<style>
+#mobile-menu{max-height:0;overflow:hidden;opacity:0;transition:max-height .4s,opacity .4s}
+#mobile-menu.open{opacity:1;max-height:65vh;overflow:auto}
+#header img{width:auto;max-width:min(68vw,360px);height:auto;max-height:144px}
+@media(max-width:1150px){#header .hidden.md\:flex{display:none}#header .md\:hidden{display:block}}
+@media(min-width:1151px){#header nav{gap:24px}}
+html{scroll-padding-top:165px}body{overflow-x:hidden}
+.reading p,.reading li,.summary{text-align:justify;hyphens:auto;overflow-wrap:anywhere;color:#616160}
+.reading p,.reading li{margin:0 0 1em;font-size:18px;line-height:1.62}
+.reading h2{font-size:clamp(26px,3vw,32px);font-weight:700;line-height:1.22;margin:1.25em 0 .55em;color:#0f172a}
+.reading li{margin-left:1.2em;list-style:disc}
+.reading a,.summary a{color:#236e6e;text-decoration:underline;text-underline-offset:3px}
+.reading strong{color:#0f172a}
+@media(prefers-reduced-motion:reduce){.reveal,.reveal-left,.reveal-right{opacity:1!important;transform:none!important}*{transition:none!important;animation:none!important}}
+</style></head>
 
 <body class="bg-background-light text-gray-custom">
 
@@ -162,7 +176,7 @@
         <a href="sobre.html" class="text-sm font-medium hover:text-primary transition-colors">Sobre Ivanilde</a>
         <a href="especialidades.html" class="text-sm font-medium hover:text-primary transition-colors">Áreas de
           Atuação</a>
-      </nav>
+      <a href="blog.html" class="text-sm font-medium hover:text-primary">Blog</a></nav>
 
       <div class="hidden md:flex items-center gap-4">
         <a href="https://www.instagram.com/ivanildecavalcanti.endocrino/" target="_blank" rel="noopener"
@@ -205,7 +219,7 @@
           <span class="material-symbols-outlined text-lg">calendar_month</span>
           Agendar Consulta
         </a>
-      </nav>
+      <a class="mobile-link px-3 py-3" href="blog.html">Blog</a><a class="mobile-link px-3 py-3" href="index.html#blog">Artigos e eventos</a><a class="mobile-link px-3 py-3" href="index.html#locais">Locais de atendimento</a></nav>
     </div>
   </header>
 
@@ -536,25 +550,24 @@
   </section>
 
   <!-- ═══ A CLÍNICA ═══ -->
-  <section class="py-24 px-6 lg:px-12 bg-white" id="locais">
+  <section id="blog" class="py-20 px-6 bg-sand/30"><div class="max-w-6xl mx-auto text-center"><div class="reveal"><span class="text-primary uppercase text-sm font-bold tracking-widest">Informação em saúde</span><h2 class="text-slate-900 text-4xl font-bold mt-4 mb-6">Blog e atividades</h2></div><p class="max-w-2xl mx-auto text-lg text-gray-custom mb-7 reveal">Conheça os artigos da Dra. Ivanilde sobre diabetes, tireoide, menopausa, obesidade e saúde óssea, além de encontros científicos e ações educativas.</p><a href="blog.html" class="inline-block bg-primary text-white py-4 px-7 rounded-xl hover:bg-primary/90 font-bold transition-all">Ver artigos, eventos e ações →</a></div></section><section class="py-24 px-6 lg:px-12 bg-white" id="locais">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-2xl mx-auto text-center flex flex-col gap-5 mb-16 reveal">
         <span class="text-primary font-bold uppercase tracking-widest text-xs">Nosso Ambiente</span>
-        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Sofisticação em cada detalhe</h2>
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Locais de atendimento</h2>
         <p class="text-gray-custom leading-relaxed">
-          Acreditamos que o processo de cura começa no momento em que você atravessa nossas portas. Atendemos em dois
-          endereços em Recife, cada um combinando uma atmosfera serena com infraestrutura médica de ponta.
+          Atendimento em duas clínicas no RioMar Trade Center, no Pina, em Recife.
         </p>
       </div>
 
       <div class="grid md:grid-cols-2 gap-10 lg:gap-14">
-        <!-- Local 1: Hospital Português -->
+        <!-- Local 1: Clínica Radici -->
         <div class="flex flex-col gap-8 reveal-left">
           <div class="flex justify-center">
             <div class="relative">
               <div class="absolute -inset-3 bg-sand/50 rounded-2xl -z-10"></div>
               <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
-                <img src="dra-ivanilde-nova.jpg" alt="Hospital Português — Clínica RCDB, Recife"
+                <img src="dra-ivanilde-nova.jpg" alt="Dra. Ivanilde Cavalcanti"
                   class="w-full h-full object-cover object-center aspect-[4/5]" loading="lazy" />
               </div>
             </div>
@@ -565,9 +578,8 @@
                 <span class="material-symbols-outlined">location_on</span>
               </div>
               <div>
-                <p class="font-bold text-slate-900">Hospital Português — Clínica RCDB</p>
-                <p class="text-gray-custom text-sm">Av. Gov. Agamenon Magalhães, 4760 — Real Cirurgia Bariátrica e
-                  Digestiva<br />Paissandu, Recife - PE</p>
+                <p class="font-bold text-slate-900">Clínica Radici — RioMar Trade Center</p>
+                <p class="text-gray-custom text-sm">Av. República do Líbano, 256 — Torre 5, salas 503 e 505<br>Pina, Recife - PE</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
@@ -576,10 +588,10 @@
               </div>
               <div>
                 <p class="font-bold text-slate-900">Horário de Atendimento</p>
-                <p class="text-gray-custom text-sm">Segunda-feira: 13:00–19:00 &nbsp;|&nbsp; Quinta-feira: 13:00–19:00</p>
+                <p class="text-gray-custom text-sm">Segunda-feira, das 14h às 18h</p>
               </div>
             </div>
-            <a href="https://maps.google.com/?q=Hospital+Portugu%C3%AAs+Av.+Gov.+Agamenon+Magalh%C3%A3es+4760+Recife+PE"
+            <a href="https://maps.google.com/?q=RioMar+Trade+Center+Torre+5+Recife"
               target="_blank" rel="noopener"
               class="inline-flex items-center gap-2 text-primary font-bold text-sm hover:text-primary/80 transition-colors">
               <span class="material-symbols-outlined text-lg">map</span>
@@ -616,7 +628,7 @@
               </div>
               <div>
                 <p class="font-bold text-slate-900">Horário de Atendimento</p>
-                <p class="text-gray-custom text-sm">Sexta-feira: 08:00–13:00</p>
+                <p class="text-gray-custom text-sm">Quinta e sexta-feira, das 8h às 13h</p>
               </div>
             </div>
             <a href="https://maps.google.com/?q=Cl%C3%ADnica+Lunes+Av.+Rep%C3%BAblica+do+L%C3%ADbano+251+Torre+4+Pina+Recife+PE"
@@ -686,7 +698,7 @@
           <li><a href="https://www.escavador.com/sobre/9599033/ivanilde-vasconcelos-cavalcanti" target="_blank"
               class="hover:text-primary transition-colors">Sobre Dra. Ivanilde</a></li>
           <li><a href="especialidades.html" class="hover:text-primary transition-colors">Áreas de Atuação</a></li>
-          <li><a href="index.html#locais" class="hover:text-primary transition-colors">Locais de Atendimento</a></li>
+          <li><a href="blog.html">Blog e atividades</a></li><li><a href="index.html#blog">Artigos e eventos</a></li><li><a href="index.html#locais" class="hover:text-primary transition-colors">Locais de Atendimento</a></li>
           <li><a href="https://wa.me/5581996849482" target="_blank" class="hover:text-primary transition-colors">Agendar
               Consulta</a></li>
         </ul>
@@ -701,15 +713,12 @@
           </li>
           <li class="flex items-start gap-3">
             <span class="material-symbols-outlined text-primary text-sm mt-0.5">location_on</span>
-            <span><strong class="text-white font-bold">Hospital Português — Clínica RCDB</strong><br />Av. Gov. Agamenon
-              Magalhães, 4760<br />Paissandu, Recife - PE<br /><span class="text-slate-500">Seg. e Qui.:
-                13:00–19:00</span></span>
+            <span><strong class="text-white font-bold">Clínica Radici — RioMar Trade Center</strong><br>Av. República do Líbano, 256 — Torre 5, salas 503 e 505<br>Pina, Recife - PE<br><span class="text-slate-300">Segunda, 14h às 18h</span></span>
           </li>
           <li class="flex items-start gap-3">
             <span class="material-symbols-outlined text-primary text-sm mt-0.5">location_on</span>
             <span><strong class="text-white font-bold">Clínica Lunes — RioMar Trade Center</strong><br />Av. República do
-              Líbano, 251 — Torre 4, Sala 1813<br />Pina, Recife - PE<br /><span class="text-slate-500">Sex.:
-                08:00–13:00</span></span>
+              Líbano, 251 — Torre 4, Sala 1813<br />Pina, Recife - PE<br /><span class="text-slate-300">Quinta e sexta, 8h às 13h</span></span>
           </li>
         </ul>
       </div>
