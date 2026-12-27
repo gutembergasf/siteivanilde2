@@ -364,6 +364,56 @@ html{scroll-padding-top:165px}body{overflow-x:hidden}
     </div>
   </section>
 
+
+  <section id="depoimentos" aria-labelledby="titulo-depoimentos" class="bg-background-light px-6 py-12 md:py-16">
+    <div class="mx-auto max-w-6xl">
+      <div class="reveal text-center">
+        <span class="font-bold uppercase tracking-widest text-xs" style="color:#226e6e">Doctoralia</span>
+        <h2 id="titulo-depoimentos" class="text-3xl md:text-4xl font-bold text-slate-900 mt-3 mb-4">O que dizem os pacientes</h2>
+        <a class="inline-flex flex-wrap items-center justify-center gap-3 text-lg text-slate-900 hover:underline underline-offset-4" href="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti#profile-reviews" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true" class="text-primary tracking-widest" id="review-stars">★★★★★</span>
+          <strong id="review-rating">5,0 de 5</strong><span aria-hidden="true">·</span><span id="review-count">176 opiniões</span>
+        </a>
+        <p id="review-date" class="text-sm mt-1">Dados da Doctoralia em 27/12/2026</p>
+      </div>
+      <div class="grid gap-4 md:grid-cols-3 my-6">
+        <figure class="reveal bg-white rounded-xl border border-sand/60 px-6 py-5 shadow-sm flex flex-col gap-3">
+          <blockquote cite="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti#profile-reviews" class="grow text-base text-slate-900 leading-relaxed"><p style="text-align:justify;hyphens:auto"><span class="text-primary font-bold" aria-hidden="true">“</span>Muito atenciosa, humana e cuidadosa.”</p></blockquote>
+          <figcaption class="text-sm text-gray-custom"><time datetime="2026-12">Dezembro de 2026</time></figcaption>
+        </figure>
+        <figure class="reveal bg-white rounded-xl border border-sand/60 px-6 py-5 shadow-sm flex flex-col gap-3">
+          <blockquote cite="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti#profile-reviews" class="grow text-base text-slate-900 leading-relaxed"><p style="text-align:justify;hyphens:auto"><span class="text-primary font-bold" aria-hidden="true">“</span>A dra me atendeu com muito profissionalismo […]”</p></blockquote>
+          <figcaption class="text-sm text-gray-custom"><time datetime="2026-12">Dezembro de 2026</time></figcaption>
+        </figure>
+        <figure class="reveal bg-white rounded-xl border border-sand/60 px-6 py-5 shadow-sm flex flex-col gap-3">
+          <blockquote cite="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti#profile-reviews" class="grow text-base text-slate-900 leading-relaxed"><p style="text-align:justify;hyphens:auto"><span class="text-primary font-bold" aria-hidden="true">“</span>Muito atenciosa. Busca saber todas as informações.”</p></blockquote>
+          <figcaption class="text-sm text-gray-custom"><time datetime="2026-11">Novembro de 2026</time></figcaption>
+        </figure>
+      </div>
+      <div class="flex flex-wrap justify-center items-center gap-x-7 gap-y-2">
+        <a class="inline-flex items-center px-5 py-3 rounded-xl font-bold text-white transition-colors" style="background:#226e6e" href="https://www.doctoralia.com.br/adicionar-opiniao/ivanilde-cavalcanti" target="_blank" rel="noopener noreferrer">Avaliar na Doctoralia ↗</a>
+        <a class="font-bold py-3 hover:underline underline-offset-4" style="color:#226e6e" href="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti#profile-reviews" target="_blank" rel="noopener noreferrer">Ler todas as opiniões ↗</a>
+      </div>
+    </div>
+  </section>
+  <script>
+    (async () => {
+      try {
+        const response=await fetch('/api/doctoralia');
+        if(!response.ok) return;
+        const {rating,count,checkedAt}=await response.json();
+        const when=new Date(checkedAt);
+        if(!(rating>0 && rating<=5 && Number.isSafeInteger(count) && count>0 && Number.isFinite(when.getTime()))) return;
+        const date=when.toLocaleDateString('pt-BR',{timeZone:'America/Recife'});
+        document.getElementById('review-date').textContent='Dados da Doctoralia em '+date;
+        document.getElementById('review-rating').textContent=rating.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:2})+' de 5';
+        document.getElementById('review-count').textContent=count.toLocaleString('pt-BR')+(count===1?' opinião':' opiniões');
+        document.getElementById('review-stars').textContent=rating===5?'★★★★★':'★';
+      } catch { /* Keep the dated, verified values when offline. */ }
+    })();
+  </script>
+  <section id="entrevistas" class="py-20 px-6 bg-sand/30"><div class="max-w-6xl mx-auto text-center"><div class="reveal"><span class="text-primary uppercase text-sm font-bold tracking-widest">Informação em saúde</span><h2 class="text-slate-900 text-4xl font-bold mt-4 mb-6">Entrevistas e informação em saúde</h2></div><div class="press-grid"><a class="press-item reveal" href="https://www.youtube.com/watch?v=v9ERqRnC6PE" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/v9ERqRnC6PE/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>Entrevista · 6:38</small><h3>Diabetes: conheça os principais mitos sobre a doença</h3><b>Assistir no YouTube ↗</b></div></a><a class="press-item reveal" href="https://www.youtube.com/shorts/S3fOIz9Bjf8" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/S3fOIz9Bjf8/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>TV Guararapes · 1:29</small><h3>Canetas emagrecedoras: por quanto tempo é preciso usar?</h3><b>Assistir no YouTube ↗</b></div></a><a class="press-item reveal" href="https://www.youtube.com/shorts/1QLdUmg9sys" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/1QLdUmg9sys/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>TV Guararapes · 1:26</small><h3>O impacto das canetas emagrecedoras no tratamento da obesidade</h3><b>Assistir no YouTube ↗</b></div></a></div><p class="max-w-2xl mx-auto text-lg text-gray-custom mb-7 reveal">Conheça os artigos da Dra. Ivanilde sobre diabetes, tireoide, menopausa, obesidade e saúde óssea, além de encontros científicos e ações educativas.</p><a href="blog.html" class="inline-block bg-primary text-white py-4 px-7 rounded-xl hover:bg-primary/90 font-bold transition-all">Ver artigos, eventos e ações →</a></div></section>
+
   <!-- ═══ ESPECIALIDADES ═══ -->
   <section class="py-24 px-6 lg:px-12 bg-background-light" id="especialidades">
     <div class="max-w-7xl mx-auto">
@@ -565,30 +615,6 @@ html{scroll-padding-top:165px}body{overflow-x:hidden}
   </section>
 
   <!-- ═══ A CLÍNICA ═══ -->
-  <section id="entrevistas" class="py-20 px-6 bg-sand/30"><div class="max-w-6xl mx-auto text-center"><div class="reveal"><span class="text-primary uppercase text-sm font-bold tracking-widest">Informação em saúde</span><h2 class="text-slate-900 text-4xl font-bold mt-4 mb-6">Entrevistas e informação em saúde</h2></div><div class="press-grid"><a class="press-item reveal" href="https://www.youtube.com/watch?v=v9ERqRnC6PE" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/v9ERqRnC6PE/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>Entrevista · 6:38</small><h3>Diabetes: conheça os principais mitos sobre a doença</h3><b>Assistir no YouTube ↗</b></div></a><a class="press-item reveal" href="https://www.youtube.com/shorts/S3fOIz9Bjf8" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/S3fOIz9Bjf8/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>TV Guararapes · 1:29</small><h3>Canetas emagrecedoras: por quanto tempo é preciso usar?</h3><b>Assistir no YouTube ↗</b></div></a><a class="press-item reveal" href="https://www.youtube.com/shorts/1QLdUmg9sys" target="_blank" rel="noopener noreferrer"><div class="press-cover"><img src="https://i.ytimg.com/vi/1QLdUmg9sys/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></div><div class="press-text"><small>TV Guararapes · 1:26</small><h3>O impacto das canetas emagrecedoras no tratamento da obesidade</h3><b>Assistir no YouTube ↗</b></div></a></div><p class="max-w-2xl mx-auto text-lg text-gray-custom mb-7 reveal">Conheça os artigos da Dra. Ivanilde sobre diabetes, tireoide, menopausa, obesidade e saúde óssea, além de encontros científicos e ações educativas.</p><a href="blog.html" class="inline-block bg-primary text-white py-4 px-7 rounded-xl hover:bg-primary/90 font-bold transition-all">Ver artigos, eventos e ações →</a></div></section>
-  <section id="depoimentos" aria-labelledby="titulo-depoimentos" class="bg-background-light px-6 py-16 md:py-20">
-    <div class="mx-auto max-w-5xl">
-      <div class="reveal text-center">
-        <span class="text-primary font-bold uppercase tracking-widest text-xs">Avaliações na Doctoralia</span>
-        <h2 id="titulo-depoimentos" class="text-3xl md:text-4xl font-bold text-slate-900 mt-3 mb-8">O que dizem os pacientes</h2>
-      </div>
-      <div class="grid gap-5 md:grid-cols-2">
-        <figure class="reveal bg-white rounded-2xl border border-sand/60 p-7 md:p-9 flex flex-col gap-6 shadow-sm">
-          <svg aria-hidden="true" width="36" height="26" viewBox="0 0 36 26" fill="#339999"><path d="M0 26V15C0 7 4 2 13 0l1 4C9 6 7 9 7 13h7v13zm21 0V15c0-8 4-13 13-15l1 4c-5 2-7 5-7 9h7v13z"/></svg>
-          <blockquote cite="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti" class="text-slate-900 text-xl md:text-2xl leading-relaxed grow"><p style="text-align:justify;hyphens:auto">A dra me atendeu com muito profissionalismo […]</p></blockquote>
-          <figcaption class="text-sm text-gray-custom border-t border-sand pt-4">Doctoralia <span aria-hidden="true">·</span> <time datetime="2026-12">Dezembro de 2026</time></figcaption>
-        </figure>
-        <figure class="reveal bg-white rounded-2xl border border-sand/60 p-7 md:p-9 flex flex-col gap-6 shadow-sm">
-          <svg aria-hidden="true" width="36" height="26" viewBox="0 0 36 26" fill="#339999"><path d="M0 26V15C0 7 4 2 13 0l1 4C9 6 7 9 7 13h7v13zm21 0V15c0-8 4-13 13-15l1 4c-5 2-7 5-7 9h7v13z"/></svg>
-          <blockquote cite="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti" class="text-slate-900 text-xl md:text-2xl leading-relaxed grow"><p style="text-align:justify;hyphens:auto">Muito atenciosa. Busca saber todas as informações.</p></blockquote>
-          <figcaption class="text-sm text-gray-custom border-t border-sand pt-4">Doctoralia <span aria-hidden="true">·</span> <time datetime="2026-11">Novembro de 2026</time></figcaption>
-        </figure>
-      </div>
-      <div class="text-center mt-8">
-        <a class="inline-flex items-center gap-2 font-bold hover:underline underline-offset-4" style="color:#226e6e" href="https://www.doctoralia.com.br/perfil/ivanilde-cavalcanti" target="_blank" rel="noopener noreferrer">Ler todas as opiniões na Doctoralia <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-  </section>
   <section class="py-24 px-6 lg:px-12 bg-white" id="locais">
     <div class="max-w-7xl mx-auto">
       <div class="max-w-2xl mx-auto text-center flex flex-col gap-5 mb-16 reveal">
